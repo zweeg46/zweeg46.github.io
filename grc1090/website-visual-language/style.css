@@ -275,4 +275,57 @@ article {
 		background: transparent;
 		text-align: left;
 	}
+
+}
+
+a:focus-visible {
+	outline: 3px solid #DE1901;
+	outline-offset: 3px;
+}
+
+.featured-categories {
+	margin-top: 3em;
+	padding: 1.5em;
+	background-color: #eeeeee;
+}
+
+.featured-categories h2 {
+	color: #222222;
+}
+
+.cards {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 1em;
+}
+
+.card {
+	display: flex;
+	flex-direction: column;
+	flex: 1 1 15em;
+	max-width: 22em;
+	background-color: white;
+	border: 1px solid #777777;
+}
+
+.cardphoto {
+	width: 100%;
+	display: block;
+}
+
+.cardarticle {
+	flex-grow: 1;
+	padding: 1.5em;
+}
+
+.cardarticle h3 {
+	margin-top: 0;
+}
+
+.cardarticle a {
+	display: inline-block;
+	padding: 0.6em;
+	color: black;
+	background-color: #DE1901;
 }
