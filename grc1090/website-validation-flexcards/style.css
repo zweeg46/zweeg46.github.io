@@ -324,8 +324,8 @@ a:focus-visible {
 }
 
 .cardarticle a {
-	display: inline-block;
-	padding: 0.6em;
-	color: black;
-	background-color: #DE1901;
+    display: inline-block;
+    padding: 0.6em;
+    color: white;
+    background-color: #a00000;
 }
